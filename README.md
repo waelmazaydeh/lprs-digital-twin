@@ -62,6 +62,10 @@ Zone search 200-209; installation errors 300-399 (traffic) and 700000+ (errors);
 Main studies 0-19; greedy training 200-203; fusion thresholds 1000-1019 and fusion test 1100-1139 (first used after the
 rules were frozen); recogniser training 5000+, recogniser measurement 6000+.
 
+## Changes in 3.0.1
+- Australian character height corrected from 80 mm to 77 mm (South Australia specifies 70-77 mm for standard alphanumeric plates). Only the AU rows of `e7_plate_formats.csv` (Table 14) change.
+- `configs/plates.json` names the published rule for DE, UK, BR, US and AU.
+
 ## Changes in 3.0.0
 - New studies: fixed-pose control for the incidence limit, zone search, installation errors, light, CEF exponent and input form,
   calibration, unseen fonts, photographs of real plates with an external recogniser.
