@@ -1,11 +1,11 @@
 {
- "_comment": "Nominal outer plate size and character height in metres. Character heights checked against published rules for DE (75 mm) and UK (79 mm); the others are representative and must be confirmed with the issuing authority before design use.",
+ "_comment": "Nominal outer plate size and character height in metres. Character heights checked against published rules: DE 75 mm (FZV 2023, Annex 4), UK 79 mm (SI 2001/561), BR 65 mm (CONTRAN Resolution 969/2022), US 70 mm (minimum of 2 3/4 in, California Vehicle Code 4852), AU 77 mm (upper end of 70-77 mm, South Australia notice of 22 January 2026). EU, CN, JP and GENERIC are representative and must be confirmed with the issuing authority before design use.",
  "EU":      {"width": 0.520, "height": 0.110, "char_height": 0.077},
  "DE":      {"width": 0.520, "height": 0.110, "char_height": 0.075},
  "UK":      {"width": 0.520, "height": 0.111, "char_height": 0.079},
  "US":      {"width": 0.305, "height": 0.152, "char_height": 0.070},
  "CN":      {"width": 0.440, "height": 0.140, "char_height": 0.090},
- "AU":      {"width": 0.372, "height": 0.134, "char_height": 0.080},
+ "AU":      {"width": 0.372, "height": 0.134, "char_height": 0.077},
  "BR":      {"width": 0.400, "height": 0.130, "char_height": 0.065},
  "JP":      {"width": 0.330, "height": 0.165, "char_height": 0.080},
  "GENERIC": {"width": 0.400, "height": 0.130, "char_height": 0.070}
