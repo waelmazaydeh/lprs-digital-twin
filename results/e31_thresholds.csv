@@ -1,0 +1,105 @@
+layout,reader,rule,threshold
+Dual-side,nominal,OR (best frame),0.994232
+Dual-side,nominal,AND (agreement),0.0
+Dual-side,nominal,Majority,0.4
+Dual-side,nominal,Confidence-weighted,0.466507
+Dual-side,nominal,Dempster-Shafer,0.606161
+Dual-side,nominal,CEF (proposed),8.558359
+Dual-side,nominal,"CEF, geometry-weighted",9.094652
+Dual-side,nominal,Single camera 1,0.634385
+Dual-side,nominal,Single camera 2,0.694034
+Dual-side,correlated errors x3,OR (best frame),0.996245
+Dual-side,correlated errors x3,AND (agreement),0.0
+Dual-side,correlated errors x3,Majority,0.45
+Dual-side,correlated errors x3,Confidence-weighted,0.480611
+Dual-side,correlated errors x3,Dempster-Shafer,0.658738
+Dual-side,correlated errors x3,CEF (proposed),9.41549
+Dual-side,correlated errors x3,"CEF, geometry-weighted",9.751722
+Dual-side,correlated errors x3,Single camera 1,0.709569
+Dual-side,correlated errors x3,Single camera 2,0.798966
+Dual-side,over-confident,OR (best frame),0.999909
+Dual-side,over-confident,AND (agreement),0.0
+Dual-side,over-confident,Majority,0.4
+Dual-side,over-confident,Confidence-weighted,0.473097
+Dual-side,over-confident,Dempster-Shafer,0.604896
+Dual-side,over-confident,CEF (proposed),10.112098
+Dual-side,over-confident,"CEF, geometry-weighted",10.101677
+Dual-side,over-confident,Single camera 1,0.683264
+Dual-side,over-confident,Single camera 2,0.731356
+Dual-side,fitted constants,OR (best frame),0.999923
+Dual-side,fitted constants,AND (agreement),0.0
+Dual-side,fitted constants,Majority,0.5
+Dual-side,fitted constants,Confidence-weighted,0.504549
+Dual-side,fitted constants,Dempster-Shafer,0.699009
+Dual-side,fitted constants,CEF (proposed),2.108119
+Dual-side,fitted constants,"CEF, geometry-weighted",2.10983
+Dual-side,fitted constants,Single camera 1,0.999723
+Dual-side,fitted constants,Single camera 2,0.999745
+Dual partitioned,nominal,OR (best frame),0.995445
+Dual partitioned,nominal,AND (agreement),0.0
+Dual partitioned,nominal,Majority,0.6
+Dual partitioned,nominal,Confidence-weighted,0.606666
+Dual partitioned,nominal,Dempster-Shafer,0.696354
+Dual partitioned,nominal,CEF (proposed),11.876723
+Dual partitioned,nominal,"CEF, geometry-weighted",12.091462
+Dual partitioned,nominal,Single camera 1,0.809135
+Dual partitioned,nominal,Single camera 2,0.903702
+Dual partitioned,correlated errors x3,OR (best frame),0.997988
+Dual partitioned,correlated errors x3,AND (agreement),0.0
+Dual partitioned,correlated errors x3,Majority,0.7
+Dual partitioned,correlated errors x3,Confidence-weighted,0.701837
+Dual partitioned,correlated errors x3,Dempster-Shafer,0.734225
+Dual partitioned,correlated errors x3,CEF (proposed),15.648247
+Dual partitioned,correlated errors x3,"CEF, geometry-weighted",15.464198
+Dual partitioned,correlated errors x3,Single camera 1,0.968231
+Dual partitioned,correlated errors x3,Single camera 2,0.984556
+Dual partitioned,over-confident,OR (best frame),0.999939
+Dual partitioned,over-confident,AND (agreement),0.0
+Dual partitioned,over-confident,Majority,0.6
+Dual partitioned,over-confident,Confidence-weighted,0.613339
+Dual partitioned,over-confident,Dempster-Shafer,0.707606
+Dual partitioned,over-confident,CEF (proposed),13.704494
+Dual partitioned,over-confident,"CEF, geometry-weighted",13.954376
+Dual partitioned,over-confident,Single camera 1,0.814688
+Dual partitioned,over-confident,Single camera 2,0.91311
+Dual partitioned,fitted constants,OR (best frame),0.999904
+Dual partitioned,fitted constants,AND (agreement),0.0
+Dual partitioned,fitted constants,Majority,0.666667
+Dual partitioned,fitted constants,Confidence-weighted,0.666658
+Dual partitioned,fitted constants,Dempster-Shafer,0.621516
+Dual partitioned,fitted constants,CEF (proposed),11.423201
+Dual partitioned,fitted constants,"CEF, geometry-weighted",11.424046
+Dual partitioned,fitted constants,Single camera 1,0.999859
+Dual partitioned,fitted constants,Single camera 2,0.999887
+Gantry,trained recogniser,OR (best frame),0.993149
+Gantry,trained recogniser,Majority,0.625
+Gantry,trained recogniser,Confidence-weighted,0.594773
+Gantry,trained recogniser,Dempster-Shafer,0.535296
+Gantry,trained recogniser,CEF (proposed),4.286365
+Gantry,trained recogniser,"CEF, geometry-weighted",4.072276
+Right-side,trained recogniser,OR (best frame),0.997255
+Right-side,trained recogniser,Majority,0.9
+Right-side,trained recogniser,Confidence-weighted,0.800974
+Right-side,trained recogniser,Dempster-Shafer,0.720877
+Right-side,trained recogniser,CEF (proposed),11.914259
+Right-side,trained recogniser,"CEF, geometry-weighted",7.405285
+Left-side,trained recogniser,OR (best frame),0.99784
+Left-side,trained recogniser,Majority,0.9
+Left-side,trained recogniser,Confidence-weighted,0.876843
+Left-side,trained recogniser,Dempster-Shafer,0.789158
+Left-side,trained recogniser,CEF (proposed),13.439584
+Left-side,trained recogniser,"CEF, geometry-weighted",9.099933
+Dual-side,trained recogniser,OR (best frame),0.99803
+Dual-side,trained recogniser,AND (agreement),0.676352
+Dual-side,trained recogniser,Majority,0.9
+Dual-side,trained recogniser,Confidence-weighted,0.808732
+Dual-side,trained recogniser,Dempster-Shafer,0.928211
+Dual-side,trained recogniser,CEF (proposed),16.503096
+Dual-side,trained recogniser,"CEF, geometry-weighted",12.193441
+Dual partitioned,trained recogniser,OR (best frame),0.997081
+Dual partitioned,trained recogniser,AND (agreement),0.684968
+Dual partitioned,trained recogniser,Majority,0.8
+Dual partitioned,trained recogniser,Confidence-weighted,0.787176
+Dual partitioned,trained recogniser,Dempster-Shafer,0.900754
+Dual partitioned,trained recogniser,CEF (proposed),13.061023
+Dual partitioned,trained recogniser,"CEF, geometry-weighted",12.598156

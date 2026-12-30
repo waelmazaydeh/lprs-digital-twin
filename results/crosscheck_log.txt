@@ -1,0 +1,2 @@
+geometry: 6000 cases, 512 readable, 0 flag mismatches, max |dh|=1.37e-12 px, max |dtheta|=2.13e-14 deg, max |dvisible|=0.00e+00 (116 partly hidden plates)
+fusion: 44 passages, 264 decisions, 0 mismatches

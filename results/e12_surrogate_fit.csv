@@ -1,0 +1,8 @@
+constant,assumed,fitted
+h50,9.0,4.04563
+h_slope,1.5,1.04567
+theta50,45.0,74.65402
+theta_slope,5.0,4.74797
+blur50,0.18,0.83236
+blur_slope,0.04,0.10208
+p_peak,0.997,0.99789

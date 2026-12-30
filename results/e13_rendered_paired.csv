@@ -1,0 +1,13 @@
+layout,a,b,diff,lo,hi
+Dual-side,CEF (proposed),OR (best frame),-2.222222,-2.694444,-1.75
+Dual-side,CEF (proposed),AND (agreement),3.777778,3.194444,4.388889
+Dual-side,CEF (proposed),Majority,13.055556,12.166667,13.944444
+Dual-side,CEF (proposed),Confidence-weighted,2.444444,1.833333,3.111111
+Dual-side,CEF (proposed),Dempster-Shafer,4.638889,4.0,5.277778
+Dual-side,CEF (proposed),"CEF, geometry-weighted",-1.5,-1.888889,-1.111111
+Dual partitioned,CEF (proposed),OR (best frame),-0.0,-0.361111,0.361111
+Dual partitioned,CEF (proposed),AND (agreement),6.0,5.19375,6.888889
+Dual partitioned,CEF (proposed),Majority,1.027778,0.638889,1.416667
+Dual partitioned,CEF (proposed),Confidence-weighted,0.611111,0.277778,0.944444
+Dual partitioned,CEF (proposed),Dempster-Shafer,5.555556,4.722222,6.472222
+Dual partitioned,CEF (proposed),"CEF, geometry-weighted",0.027778,0.0,0.083333

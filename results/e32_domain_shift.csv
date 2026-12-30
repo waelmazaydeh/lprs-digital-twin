@@ -1,0 +1,9 @@
+condition,crops,plate_all,char_all,n_inside,plate_inside,char_inside
+DejaVu Sans Mono Bold (training font),4000,87.2,96.793,653,98.162,99.737
+DejaVu Sans Bold,4000,38.175,85.864,653,43.185,88.821
+DejaVu Serif Bold,4000,23.425,76.696,653,34.15,85.627
+Liberation Mono Bold,4000,71.775,93.754,653,72.435,95.471
+Liberation Sans Narrow Bold,4000,35.15,84.343,653,33.538,85.561
+"training font, low light",4000,43.275,68.475,635,84.882,96.963
+"training font, strong defocus",4000,72.6,87.496,653,97.243,99.606
+"training font, heavy dirt",4000,78.075,94.786,634,95.11,99.234

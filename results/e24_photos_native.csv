@@ -1,0 +1,4 @@
+subset,plates,median_plate_px,exact,folded,exact_lo,exact_hi,folded_lo,folded_hi,syntax,syntax_lo,syntax_hi
+Europe,108,26.0,67.593,84.259,58.293,75.683,76.231,89.934,,,
+North America,222,43.5,45.495,48.649,39.077,52.067,42.153,55.19,,,
+Brazil,114,84.0,80.702,82.456,72.506,86.896,74.45,88.346,83.333,75.431,89.063

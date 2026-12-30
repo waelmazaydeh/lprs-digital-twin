@@ -1,0 +1,89 @@
+layout,reader,a,b,diff,lo,hi
+Dual-side,nominal,CEF (proposed),OR (best frame),51.833333,50.166667,53.5
+Dual-side,nominal,AND (agreement),OR (best frame),43.972222,42.277778,45.75
+Dual-side,nominal,CEF (proposed),Majority,43.861111,42.361111,45.5
+Dual-side,nominal,AND (agreement),Majority,36.0,34.361111,37.667361
+Dual-side,nominal,CEF (proposed),Confidence-weighted,34.972222,33.5,36.555556
+Dual-side,nominal,AND (agreement),Confidence-weighted,27.111111,25.416667,28.833333
+Dual-side,nominal,CEF (proposed),Dempster-Shafer,28.305556,26.832639,29.805556
+Dual-side,nominal,AND (agreement),Dempster-Shafer,20.444444,18.833333,22.027778
+Dual-side,nominal,CEF (proposed),"CEF, geometry-weighted",11.277778,10.388889,12.194444
+Dual-side,nominal,AND (agreement),"CEF, geometry-weighted",3.416667,1.777083,5.0
+Dual-side,correlated errors x3,CEF (proposed),OR (best frame),49.111111,47.360417,50.944444
+Dual-side,correlated errors x3,AND (agreement),OR (best frame),45.583333,43.5,47.611806
+Dual-side,correlated errors x3,CEF (proposed),Majority,40.944444,39.333333,42.722917
+Dual-side,correlated errors x3,AND (agreement),Majority,37.416667,35.666667,39.305556
+Dual-side,correlated errors x3,CEF (proposed),Confidence-weighted,28.694444,27.138889,30.528472
+Dual-side,correlated errors x3,AND (agreement),Confidence-weighted,25.166667,23.304861,27.195139
+Dual-side,correlated errors x3,CEF (proposed),Dempster-Shafer,28.638889,27.138889,30.388889
+Dual-side,correlated errors x3,AND (agreement),Dempster-Shafer,25.111111,23.305556,27.05625
+Dual-side,correlated errors x3,CEF (proposed),"CEF, geometry-weighted",9.972222,9.027778,10.916667
+Dual-side,correlated errors x3,AND (agreement),"CEF, geometry-weighted",6.444444,4.75,8.194444
+Dual-side,over-confident,CEF (proposed),OR (best frame),59.722222,58.083333,61.334028
+Dual-side,over-confident,AND (agreement),OR (best frame),47.333333,45.694444,49.055556
+Dual-side,over-confident,CEF (proposed),Majority,49.027778,47.5,50.583333
+Dual-side,over-confident,AND (agreement),Majority,36.638889,35.054861,38.222222
+Dual-side,over-confident,CEF (proposed),Confidence-weighted,33.305556,31.805556,34.972222
+Dual-side,over-confident,AND (agreement),Confidence-weighted,20.916667,19.138889,22.777778
+Dual-side,over-confident,CEF (proposed),Dempster-Shafer,27.111111,25.611111,28.611111
+Dual-side,over-confident,AND (agreement),Dempster-Shafer,14.722222,13.333333,16.138889
+Dual-side,over-confident,CEF (proposed),"CEF, geometry-weighted",4.805556,4.111111,5.5
+Dual-side,over-confident,AND (agreement),"CEF, geometry-weighted",-7.583333,-9.138889,-6.055556
+Dual-side,fitted constants,CEF (proposed),OR (best frame),77.416667,76.0,78.861111
+Dual-side,fitted constants,AND (agreement),OR (best frame),73.777778,72.25,75.361111
+Dual-side,fitted constants,CEF (proposed),Majority,0.083333,0.0,0.194444
+Dual-side,fitted constants,AND (agreement),Majority,-3.555556,-4.25,-2.888889
+Dual-side,fitted constants,CEF (proposed),Confidence-weighted,0.0,-0.111111,0.111111
+Dual-side,fitted constants,AND (agreement),Confidence-weighted,-3.638889,-4.333333,-2.972222
+Dual-side,fitted constants,CEF (proposed),Dempster-Shafer,-0.027778,-0.194444,0.138889
+Dual-side,fitted constants,AND (agreement),Dempster-Shafer,-3.666667,-4.333333,-3.027778
+Dual-side,fitted constants,CEF (proposed),"CEF, geometry-weighted",-0.055556,-0.138889,0.0
+Dual-side,fitted constants,AND (agreement),"CEF, geometry-weighted",-3.694444,-4.361111,-3.055556
+Dual partitioned,nominal,CEF (proposed),OR (best frame),62.972222,61.388194,64.445139
+Dual partitioned,nominal,AND (agreement),OR (best frame),55.888889,54.222222,57.5
+Dual partitioned,nominal,CEF (proposed),Majority,35.833333,34.027778,37.611111
+Dual partitioned,nominal,AND (agreement),Majority,28.75,26.972222,30.417361
+Dual partitioned,nominal,CEF (proposed),Confidence-weighted,31.75,30.0,33.5
+Dual partitioned,nominal,AND (agreement),Confidence-weighted,24.666667,22.944444,26.361111
+Dual partitioned,nominal,CEF (proposed),Dempster-Shafer,21.944444,20.416667,23.527778
+Dual partitioned,nominal,AND (agreement),Dempster-Shafer,14.861111,13.471528,16.305556
+Dual partitioned,nominal,CEF (proposed),"CEF, geometry-weighted",1.305556,0.972222,1.666667
+Dual partitioned,nominal,AND (agreement),"CEF, geometry-weighted",-5.777778,-6.777778,-4.804861
+Dual partitioned,correlated errors x3,CEF (proposed),OR (best frame),58.777778,57.5,60.055556
+Dual partitioned,correlated errors x3,AND (agreement),OR (best frame),63.111111,61.694444,64.5
+Dual partitioned,correlated errors x3,CEF (proposed),Majority,34.833333,33.361111,36.388889
+Dual partitioned,correlated errors x3,AND (agreement),Majority,39.166667,37.527778,40.805556
+Dual partitioned,correlated errors x3,CEF (proposed),Confidence-weighted,31.583333,30.111111,33.138889
+Dual partitioned,correlated errors x3,AND (agreement),Confidence-weighted,35.916667,34.138889,37.639583
+Dual partitioned,correlated errors x3,CEF (proposed),Dempster-Shafer,12.888889,11.916667,13.916667
+Dual partitioned,correlated errors x3,AND (agreement),Dempster-Shafer,17.222222,15.777083,18.694444
+Dual partitioned,correlated errors x3,CEF (proposed),"CEF, geometry-weighted",0.916667,0.583333,1.277778
+Dual partitioned,correlated errors x3,AND (agreement),"CEF, geometry-weighted",5.25,4.0,6.472222
+Dual partitioned,over-confident,CEF (proposed),OR (best frame),68.388889,66.916667,69.75
+Dual partitioned,over-confident,AND (agreement),OR (best frame),57.861111,56.194444,59.5
+Dual partitioned,over-confident,CEF (proposed),Majority,39.138889,37.416667,40.833333
+Dual partitioned,over-confident,AND (agreement),Majority,28.611111,26.833333,30.334028
+Dual partitioned,over-confident,CEF (proposed),Confidence-weighted,33.694444,31.972222,35.388889
+Dual partitioned,over-confident,AND (agreement),Confidence-weighted,23.166667,21.5,24.778472
+Dual partitioned,over-confident,CEF (proposed),Dempster-Shafer,23.916667,22.25,25.638889
+Dual partitioned,over-confident,AND (agreement),Dempster-Shafer,13.388889,11.916667,14.888889
+Dual partitioned,over-confident,CEF (proposed),"CEF, geometry-weighted",0.861111,0.583333,1.166667
+Dual partitioned,over-confident,AND (agreement),"CEF, geometry-weighted",-9.666667,-10.666667,-8.722222
+Dual partitioned,fitted constants,CEF (proposed),OR (best frame),69.861111,68.471528,71.222222
+Dual partitioned,fitted constants,AND (agreement),OR (best frame),64.25,62.638889,65.805556
+Dual partitioned,fitted constants,CEF (proposed),Majority,-0.083333,-0.25,0.055556
+Dual partitioned,fitted constants,AND (agreement),Majority,-5.694444,-6.555556,-4.888889
+Dual partitioned,fitted constants,CEF (proposed),Confidence-weighted,-0.166667,-0.333333,0.0
+Dual partitioned,fitted constants,AND (agreement),Confidence-weighted,-5.777778,-6.638889,-4.999306
+Dual partitioned,fitted constants,CEF (proposed),Dempster-Shafer,-0.25,-0.472222,-0.027778
+Dual partitioned,fitted constants,AND (agreement),Dempster-Shafer,-5.861111,-6.722222,-5.055556
+Dual partitioned,fitted constants,CEF (proposed),"CEF, geometry-weighted",-0.027778,-0.083333,0.0
+Dual partitioned,fitted constants,AND (agreement),"CEF, geometry-weighted",-5.638889,-6.5,-4.833333
+Dual-side,nominal,CEF (proposed),AND (agreement),7.861111,6.333333,9.388889
+Dual-side,correlated errors x3,CEF (proposed),AND (agreement),3.527778,1.833333,5.222222
+Dual-side,over-confident,CEF (proposed),AND (agreement),12.388889,10.861111,13.888889
+Dual-side,fitted constants,CEF (proposed),AND (agreement),3.638889,3.0,4.30625
+Dual partitioned,nominal,CEF (proposed),AND (agreement),7.083333,6.138889,8.055556
+Dual partitioned,correlated errors x3,CEF (proposed),AND (agreement),-4.333333,-5.611111,-3.055556
+Dual partitioned,over-confident,CEF (proposed),AND (agreement),10.527778,9.583333,11.5
+Dual partitioned,fitted constants,CEF (proposed),AND (agreement),5.611111,4.832639,6.472222

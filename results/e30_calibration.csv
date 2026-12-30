@@ -1,0 +1,4 @@
+reader,temperature,characters,accuracy,mean_confidence,ece,nll
+as trained,1.0,361242,99.2935,99.4013,0.1078,0.0274
+temperature scaled,1.1768,361242,99.2935,99.265,0.0336,0.0265
+share of residual on second symbol (residual > 0.05),,6887,74.3084,,,

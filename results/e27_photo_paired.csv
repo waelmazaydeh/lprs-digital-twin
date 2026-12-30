@@ -1,0 +1,37 @@
+layout,target,a,b,diff,lo,hi
+Dual-side,0.005,CEF (proposed),OR (best frame),5.2778,0.754,10.0649
+Dual-side,0.02,CEF (proposed),OR (best frame),7.7778,3.6495,12.2204
+Dual-side,none,CEF (proposed),OR (best frame),1.5741,-1.6514,4.7751
+Dual-side,0.005,CEF (proposed),AND (agreement),5.8333,2.3605,9.5154
+Dual-side,0.02,CEF (proposed),AND (agreement),-1.2037,-5.3172,2.6706
+Dual-side,none,CEF (proposed),AND (agreement),18.1481,14.4968,22.0019
+Dual-side,0.005,CEF (proposed),Majority,24.0741,17.2252,31.1115
+Dual-side,0.02,CEF (proposed),Majority,4.4444,0.4608,8.3335
+Dual-side,none,CEF (proposed),Majority,-0.1852,-1.6983,1.2093
+Dual-side,0.005,CEF (proposed),Confidence-weighted,3.7037,0.1845,7.542
+Dual-side,0.02,CEF (proposed),Confidence-weighted,-2.8704,-6.8456,1.03
+Dual-side,none,CEF (proposed),Confidence-weighted,-1.2963,-2.9525,0.0935
+Dual-side,0.005,CEF (proposed),Dempster-Shafer,1.0185,-2.5225,4.5627
+Dual-side,0.02,CEF (proposed),Dempster-Shafer,-1.1111,-4.4955,2.1597
+Dual-side,none,CEF (proposed),Dempster-Shafer,1.2037,-0.5704,3.0558
+Dual-side,0.005,CEF (proposed),"CEF, geometry-weighted",0.8333,-1.4639,3.3822
+Dual-side,0.02,CEF (proposed),"CEF, geometry-weighted",-1.6667,-3.7075,0.4587
+Dual-side,none,CEF (proposed),"CEF, geometry-weighted",-1.1111,-2.3744,0.0
+Dual partitioned,0.005,CEF (proposed),OR (best frame),18.5185,10.9857,26.1822
+Dual partitioned,0.02,CEF (proposed),OR (best frame),8.2407,3.1481,13.6912
+Dual partitioned,none,CEF (proposed),OR (best frame),5.5556,2.2809,8.8404
+Dual partitioned,0.005,CEF (proposed),AND (agreement),3.2407,-0.3749,6.9964
+Dual partitioned,0.02,CEF (proposed),AND (agreement),3.0556,0.1869,5.9982
+Dual partitioned,none,CEF (proposed),AND (agreement),13.0556,9.8681,16.5285
+Dual partitioned,0.005,CEF (proposed),Majority,12.037,5.0783,19.1958
+Dual partitioned,0.02,CEF (proposed),Majority,15.2778,8.4189,22.493
+Dual partitioned,none,CEF (proposed),Majority,0.8333,-0.1828,2.0184
+Dual partitioned,0.005,CEF (proposed),Confidence-weighted,0.2778,-3.3583,4.037
+Dual partitioned,0.02,CEF (proposed),Confidence-weighted,-1.2963,-4.4241,1.5697
+Dual partitioned,none,CEF (proposed),Confidence-weighted,0.2778,-0.5445,1.1938
+Dual partitioned,0.005,CEF (proposed),Dempster-Shafer,5.1852,2.0521,8.6558
+Dual partitioned,0.02,CEF (proposed),Dempster-Shafer,1.5741,-1.2004,4.3318
+Dual partitioned,none,CEF (proposed),Dempster-Shafer,0.8333,-0.365,2.1258
+Dual partitioned,0.005,CEF (proposed),"CEF, geometry-weighted",0.3704,-0.0936,1.0101
+Dual partitioned,0.02,CEF (proposed),"CEF, geometry-weighted",-0.6481,-1.2763,-0.1848
+Dual partitioned,none,CEF (proposed),"CEF, geometry-weighted",0.0,-0.5571,0.4695

@@ -1,0 +1,15 @@
+texture,constant,fitted
+photo,h50,10.31937
+photo,h_slope,1.34363
+photo,theta50,63.20288
+photo,theta_slope,9.46441
+photo,blur50,0.3236
+photo,blur_slope,0.04977
+photo,p_peak,0.97267
+drawn,h50,6.74722
+drawn,h_slope,0.84319
+drawn,theta50,65.71769
+drawn,theta_slope,6.33176
+drawn,blur50,0.40328
+drawn,blur_slope,0.05176
+drawn,p_peak,0.98953

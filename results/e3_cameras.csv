@@ -1,0 +1,10 @@
+layout,camera,hfov_deg,f_px
+Gantry,gantry-L1,18.854333,5781.874933
+Gantry,gantry-L2,18.854333,5781.874933
+Gantry,gantry-L3,18.854333,5781.874933
+Right-side,right-z16.5-24.5-L123-h6,26.751541,4037.230596
+Left-side,left-z16.5-24.5-L123-h6,26.751541,4037.230596
+Dual-side,left-z16.5-24.5-L123-h6,26.751541,4037.230596
+Dual-side,right-z16.5-24.5-L123-h6,26.751541,4037.230596
+Dual partitioned,left-z12.4-20.4-L12-h6,21.486647,5059.682929
+Dual partitioned,right-z12.4-20.4-L23-h6,21.486647,5059.682929
