@@ -1,0 +1,12 @@
+{
+ "_comment": "Nominal outer plate size and character height in metres. Character heights checked against published rules for DE (75 mm) and UK (79 mm); the others are representative and must be confirmed with the issuing authority before design use.",
+ "EU":      {"width": 0.520, "height": 0.110, "char_height": 0.077},
+ "DE":      {"width": 0.520, "height": 0.110, "char_height": 0.075},
+ "UK":      {"width": 0.520, "height": 0.111, "char_height": 0.079},
+ "US":      {"width": 0.305, "height": 0.152, "char_height": 0.070},
+ "CN":      {"width": 0.440, "height": 0.140, "char_height": 0.090},
+ "AU":      {"width": 0.372, "height": 0.134, "char_height": 0.080},
+ "BR":      {"width": 0.400, "height": 0.130, "char_height": 0.065},
+ "JP":      {"width": 0.330, "height": 0.165, "char_height": 0.080},
+ "GENERIC": {"width": 0.400, "height": 0.130, "char_height": 0.070}
+}
