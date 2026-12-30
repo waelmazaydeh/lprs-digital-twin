@@ -1,0 +1,14 @@
+Python 3.13.18
+dotnet 8.0.134
+jax                        0.12.2
+jaxlib                     0.12.2
+matplotlib                 3.11.2
+numpy                      2.5.3
+onnxruntime                1.29.0
+opencv-python-headless     5.0.0.93
+optax                      0.2.9
+pandas                     3.0.5
+pillow                     13.0.0.post1
+pytest                     9.1.1
+scipy                      1.18.1
+PP-OCRv3 weights: rapidocr-onnxruntime 1.2.3

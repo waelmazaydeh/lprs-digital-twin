@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "LPRS digital model for multi-lane preliminary system design"
+message: "Please cite the accompanying paper."
+version: 3.0.0
+license: MIT
+authors:
+  - family-names: "Abdelnaby"
+    given-names: "Khalil M."
+    affiliation: "Aqaba University of Technology; Al-Azhar University"
+  - family-names: "Almazaydeh"
+    given-names: "Wa'el I. A."
+    affiliation: "Aqaba University of Technology"
+  - family-names: "Rohaim"
+    given-names: "Mohamed A."
+    affiliation: "Al-Ahliyya Amman University; Al-Azhar University"

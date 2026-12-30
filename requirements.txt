@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7
+# rendered plates and recogniser (python/run_rendered.py)
+opencv-python-headless>=4.8
+pillow>=10
+jax>=0.4.30
+optax>=0.2
+# photographs of real plates (python/run_photos.py)
+onnxruntime>=1.17
+rapidocr-onnxruntime==1.2.3   # only its bundled PP-OCRv3 weights are used; if pip refuses the Python version, download the wheel, unzip it and set RAPIDOCR_DIR
