@@ -13,7 +13,8 @@ Multi-Lane License Plate Recognition Systems*. Plate formats are configurable (`
 | `python/run_review.py` | CEF exponent and input form, calibration, unseen fonts, thresholds: `e28_*` to `e32_*` |
 | `python/run_photos.py` | Photographs of real plates read by PP-OCRv3: `e24_*` to `e27_*` |
 | `models/recogniser.npz` | Trained recogniser weights used in the paper |
-| `analysis/make_figures.py` | Figures as PNG and vector PDF (Fig. 2 uses the authors' prototype screenshots) |
+| `analysis/make_figures.py` | Figures as PNG and vector PDF, except Fig. 2 |
+| `analysis/make_fig2_layouts.py` | Fig. 2, drawn to the dimensions of the model |
 | `unity/Assets/Scripts/Core/` | Engine-independent C# port of projection, readability and fusion |
 | `unity/Assets/Scripts/Runtime/` | Unity components (traffic, stepping, logging): integration prototype |
 | `csharp_check/` | .NET projects that compile the C# and compare it with Python |
@@ -61,6 +62,9 @@ differences between machines are then possible.
 Zone search 200-209; installation errors 300-399 (traffic) and 700000+ (errors); photograph streams 1200-1211, views 8000+; unseen fonts 9100+.
 Main studies 0-19; greedy training 200-203; fusion thresholds 1000-1019 and fusion test 1100-1139 (first used after the
 rules were frozen); recogniser training 5000+, recogniser measurement 6000+.
+
+## Changes in 3.0.2
+- Figures only: Fig. 2 is a black-and-white drawing instead of prototype screenshots, Fig. 3 uses the symbol Hc, labels of Fig. 1 and Fig. 5 adjusted. No code of the simulator and no result file changed.
 
 ## Changes in 3.0.1
 - Australian character height corrected from 80 mm to 77 mm (South Australia specifies 70-77 mm for standard alphanumeric plates). Only the AU rows of `e7_plate_formats.csv` (Table 14) change.

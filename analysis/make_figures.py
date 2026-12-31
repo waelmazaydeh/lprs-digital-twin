@@ -32,7 +32,7 @@ def framework():
         for i, text in enumerate(row):
             ax.add_patch(FancyBboxPatch((1 + i * 25, y), 21, 14, boxstyle="round,pad=0.5", fc="#f7f7f4", ec="#333333"))
             head, rest = text.split("\n", 1)
-            ax.text(11.5 + i * 25, y + 11, head, ha="center", va="center", weight="bold", fontsize=8.5)
+            ax.text(11.5 + i * 25, y + 11, head, ha="center", va="center", weight="bold", fontsize=8)
             ax.text(11.5 + i * 25, y + 5, rest, ha="center", va="center", fontsize=7.2)
     arrow = dict(arrowstyle="->", lw=1.4, color="#333333")
     for i in range(3):
@@ -40,14 +40,6 @@ def framework():
         ax.annotate("", (22.7 + i * 25, 11), (25.3 + i * 25, 11), arrowprops=arrow)
     ax.annotate("", (86.5, 18.8), (86.5, 25.2), arrowprops=arrow)
     save(fig, "fig1_framework.png")
-
-
-def scenes():
-    fig, axes = plt.subplots(2, 2, figsize=(6.0, 5.1))
-    for ax, i, t in zip(axes.flat, (2, 3, 4, 5), ("(a) Gantry", "(b) One pole, left of the view", "(c) One pole, right of the view", "(d) Two poles")):
-        ax.imshow(plt.imread(F / f"image{i}.png")); ax.axis("off"); ax.set_title(t, fontsize=9)
-    fig.tight_layout()
-    save(fig, "fig2_scenes.png")
 
 
 def angle():
@@ -117,10 +109,10 @@ def crops():
     plate = json.loads((ROOT / "configs/plates.json").read_text())["EU"]
     lay, R, rng = matched_layouts(Road()), Renderer(plate), np.random.default_rng(4)
     left, gantry, pair = lay["Left-side"][0], lay["Gantry"][1], lay["Dual partitioned"][0]
-    cases = [("Gantry, 10 m", gantry, 0.0, 10.0, None), ("Partitioned, 16 m", pair, 0.0, 16.0, None),
-             ("Single pole, far lane, 17 m", left, 3.5, 17.0, None), ("Single pole, far lane, 30 m", left, 3.5, 30.0, None),
-             ("Partitioned, partly hidden", pair, 0.0, 16.0, [0, 1, 2, 3])]
-    fig, axes = plt.subplots(3, 5, figsize=(7.0, 1.75))
+    cases = [("Gantry,\n10 m", gantry, 0.0, 10.0, None), ("Partitioned,\n16 m", pair, 0.0, 16.0, None),
+             ("Single pole,\nfar lane, 17 m", left, 3.5, 17.0, None), ("Single pole,\nfar lane, 30 m", left, 3.5, 30.0, None),
+             ("Partitioned,\npartly hidden", pair, 0.0, 16.0, [0, 1, 2, 3])]
+    fig, axes = plt.subplots(3, 5, figsize=(6.4, 2.0))
     for j, (name, cam, x, z, hid) in enumerate(cases):
         h = np.zeros(21, bool)
         if hid: h[hid] = True
@@ -131,8 +123,8 @@ def crops():
             ax = axes[i, j]
             ax.imshow(R.crop(R.texture(sample_look(rng)), q, b - a, rng, h, rng.uniform(.5, .9), rng.uniform(.8, 1.15)), cmap="gray", vmin=0, vmax=1)
             ax.axis("off")
-        axes[0, j].set_title(f"{name}\n({px:.0f} px characters)", fontsize=6.8)
-    fig.subplots_adjust(wspace=.06, hspace=.08, left=0, right=1, bottom=0, top=.82)
+        axes[0, j].set_title(f"{name}\n({px:.0f} px)", fontsize=9)
+    fig.subplots_adjust(wspace=.06, hspace=.08, left=0, right=1, bottom=0, top=.74)
     save(fig, "fig7_crops.png")
 
 
@@ -187,7 +179,7 @@ def coordinates():
     ax.set_xlim(-4.6, 34); ax.set_ylim(-8.2, 7.6); ax.set_aspect("equal"); ax.axis("off"); ax.set_title("(a) Plan view", fontsize=9, loc="left")
     s_ = d[d.layout == "Gantry"].iloc[0]; q = t.iloc[0]
     bx.plot([0, 30], [0, 0], color="#777777", lw=1.2)
-    bx.plot([0, 0], [0, 6], color="#333333", lw=2); bx.plot(0, 6, marker="s", ms=8, color=C[0]); bx.text(-.5, 6, "camera\nH = 6 m", ha="right", va="center", fontsize=7.5)
+    bx.plot([0, 0], [0, 6], color="#333333", lw=2); bx.plot(0, 6, marker="s", ms=8, color=C[0]); bx.text(-.5, 6, "camera\n$H_c$ = 6 m", ha="right", va="center", fontsize=7.5)
     zf, L = 14.0, 4.5
     bx.add_patch(plt.Rectangle((zf, 0), L, 1.5, fc="#9fb7d4", ec="#333333", lw=.8)); bx.add_patch(plt.Rectangle((zf - 3.0 - L, 0), L, 1.5, fc="#d9d9d4", ec="#333333", lw=.8))
     bx.plot([0, zf], [6, .5], color=C[1], lw=1.2); bx.plot(zf, .5, marker="o", ms=5, color=C[1]); bx.text(6.2, 4.1, "line of sight", color=C[1], fontsize=7.5)
@@ -241,6 +233,6 @@ def photos():
 
 
 if __name__ == "__main__":
-    for fn in (framework, scenes, coordinates, angle, crops, gap, resolution, zone_start, fusion, rendered, photos):
+    for fn in (framework, coordinates, angle, crops, gap, resolution, zone_start, fusion, rendered, photos):
         fn()
     print("figures written to", F)

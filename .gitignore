@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+bin/
+obj/
+[Ll]ibrary/
+[Tt]emp/

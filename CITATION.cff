@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "LPRS digital model for multi-lane preliminary system design"
 message: "Please cite the accompanying paper."
-version: 3.0.1
+version: 3.0.2
 license: MIT
 authors:
   - family-names: "Abdelnaby"
